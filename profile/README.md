@@ -35,6 +35,7 @@ The wpm ecosystem consists of the following components:
 | Project | Description |
 | :--- | :--- |
 | [**cli**](https://github.com/trywpm/cli) | The core package manager CLI. Handles installation, updates, and dependency resolution. |
+| [**registry**](https://github.com/trywpm/registry) | The website and registry backend that provide the metadata, and tarballs consumed by the CLI.|
 | [**wp-to-wpm**](https://github.com/trywpm/wp-to-wpm) | A migration tool to publish plugins/themes from SVN to the wpm registry via GitHub Actions. |
 | [**setup-wpm**](https://github.com/trywpm/setup-wpm) | A GitHub Action for configuring the wpm CLI in your CI/CD pipelines. |
 
